@@ -18,7 +18,7 @@
     "lint:prettier": "prettier --cache --check ."
   },
   "dependencies": {
-    "@h5web/app": "19.0.0",
+    "@h5web/app": "20.0.0",
     "modern-normalize": "3.0.1",
     "react": "19.3.1",
     "react-dom": "19.3.1"
